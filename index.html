@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estudio Borrini – Asistencia Jurídica | Recupero Institucional de Créditos</title>
+<meta name="description" content="Estudio jurídico especializado en cobranzas institucionales, recupero de créditos y obras sociales. Gestión extrajudicial y judicial profesional.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Barlow+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --accent:#2C5F8A;
+  --accent2:#1D4A72;
+  --accent3:#3A7CB8;
+  --accent-light:#4A8FCC;
+  --accent-violet:#2E3F6B;
+  --bg:#111418;
+  --bg2:#161B22;
+  --bg3:#1C232D;
+  --bg4:#222B36;
+  --gray:#2E3A48;
+  --gray2:#3D4E5E;
+  --white:#EFF0F2;
+  --white2:#9AA5B4;
+  --white3:#5A6A7A;
+  --sep:rgba(44,95,138,0.18);
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--white);font-family:'Barlow',sans-serif;font-weight:400;line-height:1.6;overflow-x:hidden}
+::-webkit-scrollbar{width:3px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--accent2);border-radius:2px}
+
+/* NAV */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  padding:0 5%;display:flex;align-items:center;justify-content:space-between;
+  height:64px;
+  background:rgba(17,20,24,0.93);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--sep);
+  transition:all 0.3s;
+}
+.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.nav-logo-icon{
+  width:32px;height:32px;
+  background:linear-gradient(135deg,#E84035,#2196F3,#4CAF50,#FF9800);
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:16px;font-weight:700;color:#fff;
+  font-family:'Barlow Condensed',sans-serif;flex-shrink:0;
+}
+.nav-logo-text{font-family:'Barlow Condensed',sans-serif;font-size:18px;font-weight:600;letter-spacing:0.05em;color:var(--white);line-height:1.1}
+.nav-logo-sub{font-size:9px;font-weight:400;letter-spacing:0.12em;color:var(--white2);text-transform:uppercase}
+.nav-menu{display:flex;align-items:center;gap:24px;list-style:none}
+.nav-menu a{color:var(--white2);text-decoration:none;font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;transition:color 0.2s}
+.nav-menu a:hover{color:var(--accent-light)}
+.nav-cta{background:var(--accent);color:#fff!important;padding:8px 18px;border-radius:2px;font-size:11px!important;font-weight:600!important;letter-spacing:0.1em!important;transition:background 0.2s!important}
+.nav-cta:hover{background:var(--accent3)!important}
+.nav-hire{background:transparent;color:var(--accent-light)!important;border:1px solid rgba(44,95,138,0.4)!important;padding:7px 16px;border-radius:2px;font-size:11px!important;font-weight:600!important;letter-spacing:0.09em!important;transition:all 0.2s!important}
+.nav-hire:hover{background:rgba(44,95,138,0.1)!important;border-color:var(--accent-light)!important}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.hamburger span{width:24px;height:1.5px;background:var(--white);transition:all 0.3s}
+
+/* SIDE LINE */
+.side-line{
+  position:fixed;left:32px;top:0;bottom:0;width:1px;z-index:100;
+  background:linear-gradient(to bottom,transparent 0%,rgba(44,95,138,0.12) 15%,rgba(44,95,138,0.28) 50%,rgba(44,95,138,0.12) 85%,transparent 100%);
+  pointer-events:none;
+}
+.side-line::before{
+  content:'';position:absolute;left:-3px;top:30%;
+  width:7px;height:7px;border-radius:50%;
+  background:var(--accent);
+  animation:pulse 4s ease-in-out infinite;
+}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 2px rgba(44,95,138,0.2)}50%{box-shadow:0 0 0 7px rgba(44,95,138,0.08)}}
+
+/* BASE */
+section{position:relative;overflow:hidden}
+.container{max-width:1200px;margin:0 auto;padding:0 5%}
+.section-title{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:clamp(26px,3.8vw,40px);font-weight:700;
+  letter-spacing:0.05em;text-transform:uppercase;
+  color:var(--accent-light);
+  text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px;
+  margin-bottom:12px;
+}
+.section-subtitle{color:var(--white2);font-size:15px;max-width:640px;margin-bottom:60px;line-height:1.7}
+
+/* HERO */
+#inicio{min-height:100vh;display:flex;align-items:center;padding-top:80px;background:var(--bg);position:relative}
+.hero-bg-lines{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.hero-bg-lines svg{width:100%;height:100%;opacity:0.05}
+.hero-content{
+  position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:80px 5%;
+  display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;
+}
+.hero-eyebrow{
+  font-size:11px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;
+  color:var(--accent-light);margin-bottom:20px;display:flex;align-items:center;gap:10px;
+}
+.hero-eyebrow::before{content:'';width:30px;height:1px;background:var(--accent)}
+.hero-title{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:clamp(42px,5.5vw,72px);font-weight:700;line-height:1.0;letter-spacing:0.02em;margin-bottom:24px;
+}
+.hero-title em{color:var(--accent-light);font-style:normal}
+.hero-desc{color:var(--white2);font-size:16px;line-height:1.75;margin-bottom:40px;max-width:480px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:52px}
+.btn-primary{
+  background:var(--accent);color:#fff;padding:14px 28px;
+  font-size:12px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;
+  border:none;border-radius:2px;cursor:pointer;text-decoration:none;display:inline-block;transition:all 0.25s;
+}
+.btn-primary:hover{background:var(--accent3);transform:translateY(-1px)}
+.btn-outline{
+  background:transparent;color:var(--white);padding:13px 28px;
+  font-size:12px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;
+  border:1px solid rgba(239,240,242,0.25);border-radius:2px;cursor:pointer;
+  text-decoration:none;display:inline-block;transition:all 0.25s;
+}
+.btn-outline:hover{border-color:var(--accent-light);color:var(--accent-light);background:rgba(44,95,138,0.06)}
+.btn-hire{
+  background:transparent;color:var(--accent-light);padding:13px 28px;
+  font-size:12px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;
+  border:1px solid rgba(44,95,138,0.45);border-radius:2px;cursor:pointer;
+  text-decoration:none;display:inline-block;transition:all 0.25s;
+}
+.btn-hire:hover{background:rgba(44,95,138,0.1);border-color:var(--accent-light)}
+
+/* HERO PILLARS - replace stats */
+.hero-pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--sep);border:1px solid var(--sep)}
+.hero-pillar{background:var(--bg2);padding:22px 20px;display:flex;align-items:flex-start;gap:12px}
+.hero-pillar-icon{font-size:18px;flex-shrink:0;margin-top:2px;opacity:0.7}
+.hero-pillar-title{font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--white);margin-bottom:2px}
+.hero-pillar-sub{font-size:11px;color:var(--white2);line-height:1.4}
+
+/* HERO VISUAL */
+.hero-visual{position:relative;display:flex;align-items:center;justify-content:center}
+.hero-circle-outer{
+  width:380px;height:380px;border-radius:50%;
+  border:1px solid rgba(44,95,138,0.2);
+  display:flex;align-items:center;justify-content:center;position:relative;
+  animation:rotateSlow 45s linear infinite;
+}
+@keyframes rotateSlow{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.hero-circle-inner{
+  width:270px;height:270px;border-radius:50%;
+  border:1px solid rgba(44,95,138,0.35);
+  display:flex;align-items:center;justify-content:center;position:relative;
+  animation:rotateSlow 28s linear infinite reverse;
+}
+.hero-circle-center{
+  width:170px;height:170px;border-radius:50%;background:var(--bg2);
+  border:1.5px solid var(--accent);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+}
+.hero-orbit-dot{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--accent);top:-3.5px;left:calc(50% - 3.5px)}
+.hero-orbit-dot2{position:absolute;width:5px;height:5px;border-radius:50%;background:var(--white2);bottom:-2.5px;right:calc(25% - 2.5px)}
+.hero-center-logo{font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;text-align:center;line-height:1.3}
+.hero-center-logo span{color:var(--accent-light);display:block;font-size:22px;font-weight:700}
+
+/* SECTION BACKGROUNDS - subtle tonal separation */
+#nosotros{padding:100px 0;background:var(--bg2)}
+#metodologia{padding:100px 0;background:var(--bg);border-top:1px solid var(--sep)}
+#servicios{padding:100px 0;background:var(--bg3);border-top:1px solid var(--sep)}
+#valor{padding:100px 0;background:var(--bg);border-top:1px solid var(--sep)}
+#alcance{padding:100px 0;background:var(--bg2);border-top:1px solid var(--sep)}
+#estadisticas{padding:100px 0;background:var(--bg4);border-top:1px solid var(--sep)}
+#referentes{padding:100px 0;background:var(--bg);border-top:1px solid var(--sep)}
+#fraude{padding:60px 0;background:var(--bg2);border-top:1px solid var(--sep);border-bottom:1px solid var(--sep)}
+#contacto{padding:100px 0;background:var(--bg3);border-top:1px solid var(--sep)}
+
+/* NOSOTROS */
+.nosotros-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.nosotros-visual{position:relative}
+.nosotros-diagram{
+  width:100%;max-width:400px;
+  border:1px solid var(--sep);padding:36px;position:relative;
+  background:var(--bg);
+}
+.nosotros-diagram::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--accent),transparent)}
+.nosotros-grid-graphic{
+  display:grid;grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(8,1fr);
+  gap:6px;width:100%;height:200px;margin-bottom:24px;
+}
+.ng-dot{width:100%;padding-top:100%;border-radius:50%;transition:all 0.3s}
+.ng-dot.lit{background:var(--accent);opacity:0.8}
+.ng-dot.dim{background:var(--gray);opacity:0.25}
+.ng-dot.mid{background:var(--accent2);opacity:0.5}
+.nosotros-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.tag{
+  padding:5px 14px;border:1px solid var(--sep);
+  font-size:11px;color:var(--white2);letter-spacing:0.06em;text-transform:uppercase;
+  border-radius:1px;transition:all 0.2s;
+}
+.tag:hover{border-color:var(--accent);color:var(--white)}
+.nosotros-text p{color:var(--white2);margin-bottom:20px;font-size:15px;line-height:1.8}
+.nosotros-text strong{color:var(--white);font-weight:600}
+
+/* ETAPA EXTRAJUDICIAL */
+.etapa-intro{text-align:center;margin-bottom:70px}
+.etapa-intro .section-subtitle{margin:0 auto;text-align:center;max-width:600px}
+.process-track{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.process-track::before{
+  content:'';position:absolute;top:55px;left:12.5%;right:12.5%;height:1px;
+  background:linear-gradient(90deg,rgba(44,95,138,0.05),var(--accent),var(--accent),rgba(44,95,138,0.05));
+  z-index:0;
+}
+.process-step{
+  position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;padding:0 16px;
+  opacity:0;transform:translateY(22px);transition:opacity 0.65s ease,transform 0.65s ease;
+}
+.process-step.visible{opacity:1;transform:translateY(0)}
+.process-step:nth-child(1){transition-delay:0.08s}
+.process-step:nth-child(2){transition-delay:0.22s}
+.process-step:nth-child(3){transition-delay:0.36s}
+.process-step:nth-child(4){transition-delay:0.5s}
+.step-circle{
+  width:110px;height:110px;border-radius:50%;
+  background:var(--bg2);border:1.5px solid var(--gray2);
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:28px;position:relative;
+  transition:border-color 0.4s,box-shadow 0.4s;
+  animation:stepFloat 5s ease-in-out infinite;
+}
+.process-step:nth-child(2) .step-circle{animation-delay:1.2s}
+.process-step:nth-child(3) .step-circle{animation-delay:2.4s}
+.process-step:nth-child(4) .step-circle{animation-delay:3.6s}
+@keyframes stepFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.step-circle:hover{border-color:var(--accent);box-shadow:0 0 16px rgba(44,95,138,0.15)}
+.step-circle::after{
+  content:'';position:absolute;inset:-9px;border-radius:50%;
+  border:1px solid rgba(44,95,138,0.12);
+  animation:pulseRing 3s ease-in-out infinite;
+}
+@keyframes pulseRing{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.4;transform:scale(1.04)}}
+.step-dot-left{position:absolute;left:-5px;top:50%;transform:translateY(-50%);width:9px;height:9px;border-radius:50%;background:var(--bg);border:1.5px solid var(--gray2)}
+.step-dot-right{position:absolute;right:-5px;top:50%;transform:translateY(-50%);width:9px;height:9px;border-radius:50%;background:var(--bg);border:1.5px solid var(--gray2)}
+.step-num{
+  position:absolute;top:-12px;left:50%;transform:translateX(-50%);
+  width:24px;height:24px;border-radius:50%;background:var(--accent);
+  font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;
+}
+.step-title{font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;text-align:center;margin-bottom:12px}
+.step-desc{font-size:13px;color:var(--white2);text-align:center;line-height:1.65}
+
+/* ETAPA JUDICIAL */
+.judicial-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.judicial-text p{color:var(--white2);margin-bottom:20px;font-size:15px;line-height:1.8}
+.judicial-text strong{color:var(--white)}
+.judicial-steps{display:flex;flex-direction:column;gap:0}
+.judicial-step{display:flex;gap:24px;align-items:flex-start;padding:24px 0;border-bottom:1px solid rgba(255,255,255,0.05);position:relative}
+.judicial-step-icon{
+  width:64px;height:64px;border-radius:50%;
+  background:var(--bg);border:1.5px solid var(--gray2);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:26px;
+  transition:border-color 0.3s;
+}
+.judicial-step:hover .judicial-step-icon{border-color:var(--accent)}
+.judicial-step-connector{position:absolute;left:31px;top:88px;width:1px;height:calc(100% - 64px);border-left:1px dashed rgba(44,95,138,0.25)}
+.judicial-step-title{font-family:'Barlow Condensed',sans-serif;font-size:17px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;margin-bottom:6px;color:var(--white)}
+.judicial-step-desc{font-size:13px;color:var(--white2);line-height:1.7}
+
+/* VALOR */
+.valor-intro{text-align:center;margin-bottom:50px}
+.valor-layout{
+  display:grid;grid-template-columns:1fr 340px 1fr;gap:0;
+  align-items:center;
+}
+.valor-col{display:flex;flex-direction:column;gap:20px}
+.valor-col-left{padding-right:40px}
+.valor-col-right{padding-left:40px}
+.valor-item{
+  display:flex;align-items:flex-start;gap:12px;
+  padding:14px 16px;
+  border:1px solid transparent;
+  border-radius:2px;
+  cursor:pointer;
+  transition:all 0.3s;
+}
+.valor-item:hover{border-color:var(--sep);background:rgba(44,95,138,0.05)}
+.valor-col-left .valor-item{flex-direction:row-reverse;text-align:right}
+.valor-item-swatch{width:10px;height:10px;border-radius:50%;flex-shrink:0;margin-top:5px}
+.valor-item-text{}
+.valor-item-icon-char{font-size:18px;flex-shrink:0;line-height:1.2}
+.valor-col-left .valor-item-icon-char{order:2}
+.valor-item-title{font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;color:var(--white);line-height:1.3;margin-bottom:1px}
+.valor-item-sub{font-size:11px;color:var(--white3);line-height:1.3}
+.valor-donut-wrap{position:relative;width:340px;height:340px;flex-shrink:0}
+.valor-donut-wrap canvas{position:absolute;top:30px;left:30px}
+.valor-donut-center{
+  position:absolute;inset:30px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  pointer-events:none;
+}
+.valor-donut-label{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;
+  color:var(--white2);text-align:center;padding:0 24px;line-height:1.4;
+  transition:all 0.25s;
+}
+.valor-mobile-grid{display:none}
+
+/* ALCANCE - new elegant abstract map */
+.alcance-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.alcance-map{position:relative;display:flex;align-items:center;justify-content:center;min-height:400px}
+.alcance-map svg{width:100%;max-width:420px}
+.alcance-text p{color:var(--white2);margin-bottom:20px;font-size:15px;line-height:1.8}
+.alcance-text strong{color:var(--white)}
+@keyframes dashFlow{to{stroke-dashoffset:-12}}
+
+/* ESTADÍSTICAS */
+.stats-wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stat-card{
+  padding:52px 32px;text-align:center;position:relative;
+  border-right:1px solid var(--sep);border-bottom:1px solid var(--sep);
+  border-top:1px solid var(--sep);
+  transition:background 0.35s;overflow:hidden;
+}
+.stat-card:first-child{border-left:1px solid var(--sep)}
+.stat-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:transparent;transition:background 0.3s}
+.stat-card:hover{background:rgba(44,95,138,0.06)}
+.stat-card:hover::before{background:var(--accent)}
+.stat-bar{
+  width:40px;height:2px;background:var(--gray);margin:0 auto 20px;
+  position:relative;overflow:hidden;
+}
+.stat-bar::after{
+  content:'';position:absolute;inset:0;background:var(--accent);
+  transform:translateX(-100%);transition:transform 1.2s ease;
+}
+.stat-card.visible .stat-bar::after{transform:translateX(0)}
+.stat-num{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:clamp(44px,4.5vw,64px);font-weight:700;
+  color:var(--accent-light);display:block;line-height:1;margin-bottom:14px;
+}
+.stat-label{font-size:12px;color:var(--white2);letter-spacing:0.07em;text-transform:uppercase;line-height:1.5}
+
+/* REFERENTES */
+.referentes-intro{text-align:center;margin-bottom:56px}
+.referentes-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.referente-card{
+  background:var(--bg2);border:1px solid var(--sep);
+  border-top:3px solid var(--accent);
+  padding:40px 40px 36px;position:relative;overflow:hidden;
+  transition:transform 0.3s,border-color 0.3s;
+}
+.referente-card:hover{transform:translateY(-4px);border-top-color:var(--accent3)}
+.referente-card::before{content:'';position:absolute;top:0;right:0;width:120px;height:120px;border-radius:50%;background:rgba(44,95,138,0.04);transform:translate(30%,-30%)}
+.ref-header{margin-bottom:20px}
+.referente-role{
+  font-size:10px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;
+  color:var(--accent-light);margin-bottom:8px;
+}
+.referente-name{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:24px;font-weight:700;letter-spacing:0.03em;color:var(--white);
+  margin-bottom:4px;line-height:1.1;
+}
+.referente-divider{width:32px;height:2px;background:var(--accent);margin-top:14px}
+.referente-details{list-style:none;margin-top:16px}
+.referente-details li{
+  font-size:13px;color:var(--white2);line-height:1.65;
+  padding-left:14px;position:relative;margin-bottom:5px;
+}
+.referente-details li::before{content:'—';position:absolute;left:0;color:var(--accent-light);font-size:10px;top:4px}
+
+/* FRAUDE / SEGURIDAD */
+.fraude-inner{
+  display:flex;align-items:flex-start;gap:32px;
+  background:var(--bg);border:1px solid var(--sep);
+  border-left:3px solid var(--accent);padding:36px 44px;
+}
+.fraude-icon-wrap{
+  width:52px;height:52px;border-radius:50%;
+  background:rgba(44,95,138,0.1);border:1px solid rgba(44,95,138,0.3);
+  display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;
+}
+.fraude-title{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:20px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;
+  color:var(--white);margin-bottom:12px;
+}
+.fraude-text{font-size:14px;color:var(--white2);line-height:1.8}
+.fraude-text strong{color:var(--white)}
+
+/* CONTACTO */
+.contacto-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.contacto-info{display:flex;flex-direction:column;gap:12px}
+.contacto-item{
+  display:flex;align-items:center;gap:16px;
+  background:var(--bg2);border:1px solid var(--sep);
+  padding:18px 24px;border-radius:2px;
+  text-decoration:none;color:var(--white);
+  transition:all 0.25s;
+}
+.contacto-item:hover{border-color:var(--accent);background:rgba(44,95,138,0.07);transform:translateX(3px)}
+.contacto-item-icon{font-size:18px;flex-shrink:0;opacity:0.7}
+.contacto-item-text{font-size:14px;font-weight:500;letter-spacing:0.02em}
+.contacto-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;padding-top:8px}
+.contacto-form{display:flex;flex-direction:column;gap:14px}
+.form-group{display:flex;flex-direction:column;gap:6px}
+.form-label{font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--white3)}
+.form-input{
+  background:var(--bg);border:1px solid var(--sep);color:var(--white);
+  padding:13px 16px;font-family:'Barlow',sans-serif;font-size:14px;
+  border-radius:2px;outline:none;transition:border-color 0.2s;
+}
+.form-input:focus{border-color:var(--accent)}
+.form-textarea{resize:vertical;min-height:110px}
+.form-submit{
+  background:var(--accent);color:#fff;border:none;
+  padding:15px 32px;font-family:'Barlow',sans-serif;
+  font-size:12px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;
+  cursor:pointer;border-radius:2px;transition:all 0.25s;margin-top:6px;
+}
+.form-submit:hover{background:var(--accent3)}
+
+/* FOOTER */
+footer{background:var(--bg);border-top:1px solid var(--sep);padding:52px 5% 32px}
+.footer-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:48px;margin-bottom:44px}
+.footer-brand{max-width:300px}
+.footer-brand p{font-size:13px;color:var(--white2);line-height:1.7;margin-top:16px}
+.footer-nav h4,.footer-contact h4{font-size:10px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent-light);margin-bottom:16px}
+.footer-nav ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.footer-nav a{color:var(--white2);text-decoration:none;font-size:13px;transition:color 0.2s}
+.footer-nav a:hover{color:var(--white)}
+.footer-contact p{color:var(--white2);font-size:13px;margin-bottom:6px;line-height:1.5}
+.footer-bottom{
+  max-width:1200px;margin:0 auto;padding-top:24px;border-top:1px solid rgba(255,255,255,0.05);
+  display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:16px;
+}
+.footer-disclaimer{font-size:11px;color:var(--white3);line-height:1.6;max-width:580px}
+.footer-legal{font-size:11px;color:var(--white3);text-align:right;line-height:1.7}
+
+/* WHATSAPP FLOAT */
+.wa-float{position:fixed;bottom:32px;right:32px;z-index:500;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.wa-btn{
+  width:54px;height:54px;border-radius:50%;background:#25D366;
+  display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:24px;
+  box-shadow:0 4px 18px rgba(37,211,102,0.25);transition:transform 0.2s;
+}
+.wa-btn:hover{transform:scale(1.08)}
+.wa-label{
+  background:var(--bg2);border:1px solid rgba(37,211,102,0.25);
+  padding:6px 14px;border-radius:20px;font-size:11px;font-weight:600;letter-spacing:0.04em;
+  color:#25D366;white-space:nowrap;opacity:0;transform:translateX(8px);
+  transition:all 0.3s;pointer-events:none;
+}
+.wa-float:hover .wa-label{opacity:1;transform:translateX(0)}
+
+/* ANIMATIONS */
+.fade-up{opacity:0;transform:translateY(22px);transition:opacity 0.7s ease,transform 0.7s ease}
+.fade-up.visible{opacity:1;transform:translateY(0)}
+
+/* MOBILE */
+@media(max-width:900px){
+  .side-line{display:none}
+  .nav-menu{display:none}
+  .hamburger{display:flex}
+  .hero-content{grid-template-columns:1fr;gap:48px;text-align:center}
+  .hero-desc{margin:0 auto 40px}
+  .hero-ctas{justify-content:center}
+  .hero-visual{display:none}
+  .nosotros-grid,.judicial-grid,.alcance-grid,.contacto-grid,.referentes-grid{grid-template-columns:1fr}
+  .nosotros-visual{display:none}
+  .process-track{grid-template-columns:1fr 1fr;gap:32px}
+  .process-track::before{display:none}
+  .stats-wrap{grid-template-columns:1fr 1fr}
+  .valor-layout{grid-template-columns:1fr}
+  .valor-col-left,.valor-col-right{display:none}
+  .valor-donut-wrap{width:280px;height:280px;margin:0 auto}
+  .valor-mobile-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:32px;width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-brand{max-width:100%}
+}
+@media(max-width:600px){
+  .process-track{grid-template-columns:1fr}
+  .stats-wrap{grid-template-columns:1fr 1fr}
+  .fraude-inner{flex-direction:column;gap:16px}
+  .referentes-grid{grid-template-columns:1fr}
+  .hero-pillars{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="side-line"></div>
+
+<!-- WA FLOAT -->
+<div class="wa-float">
+  <span class="wa-label">Quiero Negociar</span>
+  <a href="https://wa.me/5493517051390?text=Hola,%20quiero%20negociar%20mi%20deuda." class="wa-btn" target="_blank" rel="noopener" aria-label="WhatsApp">📲</a>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#inicio" class="nav-logo">
+    <div class="nav-logo-icon">B</div>
+    <div>
+      <div class="nav-logo-text">ESTUDIO BORRINI</div>
+      <div class="nav-logo-sub">Asistencia Jurídica</div>
+    </div>
+  </a>
+  <ul class="nav-menu">
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#metodologia">Metodología</a></li>
+    <li><a href="#servicios">Judicial</a></li>
+    <li><a href="#valor">Valor</a></li>
+    <li><a href="#estadisticas">Estadísticas</a></li>
+    <li><a href="#referentes">Referentes</a></li>
+    <li><a href="#contacto" class="nav-hire">Solicitar Asesoramiento</a></li>
+    <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menú"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<section id="inicio">
+  <div class="hero-bg-lines">
+    <svg viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <line x1="0" y1="200" x2="1440" y2="600" stroke="#2C5F8A" stroke-width="0.6"/>
+      <line x1="0" y1="400" x2="1440" y2="100" stroke="#2C5F8A" stroke-width="0.3"/>
+      <line x1="200" y1="0" x2="800" y2="800" stroke="#2C5F8A" stroke-width="0.4"/>
+      <line x1="800" y1="0" x2="1440" y2="800" stroke="#2C5F8A" stroke-width="0.3"/>
+      <circle cx="720" cy="400" r="300" stroke="#2C5F8A" stroke-width="0.5" fill="none"/>
+      <circle cx="720" cy="400" r="180" stroke="#2C5F8A" stroke-width="0.3" fill="none"/>
+    </svg>
+  </div>
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-eyebrow">Recupero Institucional de Créditos</div>
+      <h1 class="hero-title">
+        Gestión<br>
+        <em>Jurídica</em><br>
+        Profesional
+      </h1>
+      <p class="hero-desc">
+        Especialistas en cobranzas institucionales para Obras Sociales, entidades financiadoras del sistema de salud y recupero judicial y extrajudicial de créditos bajo Ley 23.660.
+      </p>
+      <div class="hero-ctas">
+        <a href="#contacto" class="btn-primary">Solicitar Asesoramiento</a>
+        <a href="https://wa.me/5493517051390?text=Quiero%20negociar%20mi%20deuda." class="btn-outline" target="_blank" rel="noopener">Quiero Negociar</a>
+        <a href="https://wa.me/5493517051390?text=Consulto%20por%20estado%20libre%20de%20deuda." class="btn-hire" target="_blank" rel="noopener">Libre de Deuda</a>
+      </div>
+      <div class="hero-pillars">
+        <div class="hero-pillar">
+          <div class="hero-pillar-icon">⚖️</div>
+          <div><div class="hero-pillar-title">Respaldo Jurídico</div><div class="hero-pillar-sub">Ley 23.660 y normativa complementaria</div></div>
+        </div>
+        <div class="hero-pillar">
+          <div class="hero-pillar-icon">🏛️</div>
+          <div><div class="hero-pillar-title">Trayectoria Institucional</div><div class="hero-pillar-sub">Más de 30 años de experiencia especializada</div></div>
+        </div>
+        <div class="hero-pillar">
+          <div class="hero-pillar-icon">🤝</div>
+          <div><div class="hero-pillar-title">Gestión Extrajudicial</div><div class="hero-pillar-sub">Soluciones ágiles y de menor costo operativo</div></div>
+        </div>
+        <div class="hero-pillar">
+          <div class="hero-pillar-icon">📍</div>
+          <div><div class="hero-pillar-title">Cobertura Nacional</div><div class="hero-pillar-sub">Red de partners en todo el territorio</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-circle-outer">
+        <div class="hero-orbit-dot"></div>
+        <div class="hero-circle-inner">
+          <div class="hero-orbit-dot2"></div>
+          <div class="hero-circle-center">
+            <div class="hero-center-logo"><span>B</span>BORRINI</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NOSOTROS -->
+<section id="nosotros">
+  <div class="container">
+    <div class="nosotros-grid">
+      <div class="nosotros-visual fade-up">
+        <div class="nosotros-diagram">
+          <canvas id="nosotrosCanvas" width="336" height="190" style="width:100%;display:block;margin-bottom:24px"></canvas>
+          <div class="nosotros-tags">
+            <span class="tag">Ley 23.660</span>
+            <span class="tag">Obras Sociales</span>
+            <span class="tag">Recupero Judicial</span>
+            <span class="tag">Extrajudicial</span>
+            <span class="tag">+30 años exp.</span>
+            <span class="tag">Córdoba</span>
+          </div>
+        </div>
+      </div>
+      <div class="nosotros-text fade-up">
+        <div class="section-title">Nosotros</div>
+        <p>Somos un equipo jurídico especializado en la gestión de <strong>cobranzas institucionales</strong>, con trayectoria en el asesoramiento legal a Obras Sociales, entidades financiadoras y organizaciones vinculadas al sistema sanitario.</p>
+        <p>Nuestro trabajo se basa en la implementación de procedimientos <strong>claros, documentados y auditables</strong>, que permiten a nuestros clientes ejercer sus derechos de manera efectiva y conforme a la normativa vigente.</p>
+        <p>Actuamos con <strong>criterio técnico, responsabilidad institucional y respaldo profesional</strong>, acompañando cada gestión desde su análisis inicial hasta su resolución definitiva.</p>
+        <div style="margin-top:28px">
+          <a href="#contacto" class="btn-hire" style="display:inline-block">Quiero Contratar el Servicio</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ETAPA EXTRAJUDICIAL -->
+<section id="metodologia">
+  <div class="container">
+    <div class="etapa-intro fade-up">
+      <div class="section-title" style="text-align:center">Etapa Previa Extrajudicial</div>
+      <p class="section-subtitle">Nuestro servicio prioriza la regularización de deudas sin necesidad de iniciar acciones judiciales, procurando soluciones de menor costo y mayor celeridad para el cliente.</p>
+    </div>
+    <div class="process-track">
+      <div class="process-step">
+        <div class="step-circle">
+          <div class="step-num">1</div>
+          <div class="step-dot-left"></div>
+          <div class="step-dot-right"></div>
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="4" width="28" height="36" rx="2" stroke="#6699BB" stroke-width="1.5"/>
+            <line x1="14" y1="14" x2="30" y2="14" stroke="#6699BB" stroke-width="1.5"/>
+            <line x1="14" y1="20" x2="30" y2="20" stroke="#6699BB" stroke-width="1.5"/>
+            <line x1="14" y1="26" x2="22" y2="26" stroke="#6699BB" stroke-width="1.5"/>
+            <circle cx="34" cy="34" r="6" stroke="#4A8FCC" stroke-width="1.5"/>
+            <line x1="31" y1="34" x2="37" y2="34" stroke="#4A8FCC" stroke-width="1.5"/>
+            <path d="M34 38 C38 34 38 30 34 28" stroke="#4A8FCC" stroke-width="1" fill="none"/>
+          </svg>
+        </div>
+        <div class="step-title">Recepción de la Deuda</div>
+        <p class="step-desc">El cliente remite los detalles de la deuda, incluyendo montos, períodos e intereses.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-circle">
+          <div class="step-num">2</div>
+          <div class="step-dot-left"></div>
+          <div class="step-dot-right"></div>
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="24" cy="24" r="14" stroke="#6699BB" stroke-width="1.5"/>
+            <circle cx="24" cy="24" r="8" stroke="#6699BB" stroke-width="1"/>
+            <path d="M24 10 L24 16 M24 32 L24 38 M10 24 L16 24 M32 24 L38 24" stroke="#4A8FCC" stroke-width="1.5"/>
+            <circle cx="24" cy="24" r="3" fill="#4A8FCC"/>
+          </svg>
+        </div>
+        <div class="step-title">Análisis y Contacto</div>
+        <p class="step-desc">Se evalúa la información y se contacta a los deudores mediante estrategias personalizadas.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-circle">
+          <div class="step-num">3</div>
+          <div class="step-dot-left"></div>
+          <div class="step-dot-right"></div>
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="6" width="26" height="32" rx="2" stroke="#6699BB" stroke-width="1.5"/>
+            <line x1="14" y1="16" x2="28" y2="16" stroke="#6699BB" stroke-width="1.5"/>
+            <line x1="14" y1="22" x2="28" y2="22" stroke="#6699BB" stroke-width="1.5"/>
+            <line x1="14" y1="28" x2="20" y2="28" stroke="#6699BB" stroke-width="1.5"/>
+            <circle cx="36" cy="36" r="8" stroke="#4A8FCC" stroke-width="1.5" fill="none"/>
+            <path d="M32 36 L35 39 L40 33" stroke="#4A8FCC" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="step-title">Labrado y Notificación de Actas</div>
+        <p class="step-desc">Se confecciona y notifica el acta para cumplimentar la instancia previa administrativa exigida por ley.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-circle">
+          <div class="step-num">4</div>
+          <div class="step-dot-left"></div>
+          <div class="step-dot-right"></div>
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 32 C8 20 18 14 24 14 C30 14 40 20 40 32" stroke="#6699BB" stroke-width="1.5" fill="none"/>
+            <path d="M14 28 C16 22 20 18 24 18" stroke="#4A8FCC" stroke-width="1.5" fill="none"/>
+            <path d="M20 38 L28 38 M24 34 L28 38 L24 42" stroke="#4A8FCC" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+            <circle cx="14" cy="30" r="3" fill="#6699BB"/>
+            <circle cx="34" cy="30" r="3" fill="#6699BB"/>
+          </svg>
+        </div>
+        <div class="step-title">Negociación</div>
+        <p class="step-desc">Se procura un acuerdo extrajudicial favorable para ambas partes, gestionando el pago de forma eficiente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ETAPA JUDICIAL -->
+<section id="servicios">
+  <div class="container">
+    <div class="judicial-grid">
+      <div class="fade-up">
+        <div class="section-title">Etapa Judicial</div>
+        <div class="judicial-text">
+          <p>De no ser procedente la <strong>etapa extrajudicial y agotada</strong>, nuestro equipo eleva un informe con un pormenorizado análisis de la situación económica y financiera del deudor.</p>
+          <p>A través de <strong>informes crediticios y estados patrimoniales</strong>, evaluamos en conjunto la conveniencia de procurar el recupero por la vía judicial.</p>
+          <p>De ser oportuno, se entabla demanda en el fuero que corresponda y conforme a los <strong>requisitos procesales</strong> que se deban cumplimentar, los que previo al inicio se detallan.</p>
+        </div>
+      </div>
+      <div class="judicial-steps fade-up">
+        <div class="judicial-step">
+          <div class="judicial-step-icon">📊</div>
+          <div class="judicial-step-connector"></div>
+          <div>
+            <div class="judicial-step-title">Análisis Patrimonial</div>
+            <p class="judicial-step-desc">Informe crediticio y estado patrimonial completo del deudor para evaluar viabilidad del reclamo.</p>
+          </div>
+        </div>
+        <div class="judicial-step">
+          <div class="judicial-step-icon">📋</div>
+          <div class="judicial-step-connector"></div>
+          <div>
+            <div class="judicial-step-title">Evaluación Jurídica</div>
+            <p class="judicial-step-desc">Análisis técnico de la situación legal y económica. Determinación de la estrategia procesal óptima.</p>
+          </div>
+        </div>
+        <div class="judicial-step">
+          <div class="judicial-step-icon">⚖️</div>
+          <div>
+            <div class="judicial-step-title">Acción Judicial</div>
+            <p class="judicial-step-desc">Presentación de demanda en el fuero correspondiente conforme normativa Ley 23.660 y complementarias.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALOR -->
+<section id="valor">
+  <div class="container">
+    <div class="valor-intro fade-up">
+      <div class="section-title" style="text-align:center">Valor</div>
+      <p class="section-subtitle" style="text-align:center;margin:0 auto">Nuestra propuesta de valor combina experiencia institucional, herramientas técnicas y estructura profesional orientada a resultados.</p>
+    </div>
+    <div class="valor-layout fade-up">
+      <div class="valor-col valor-col-left" id="valorLeft"></div>
+      <div class="valor-donut-wrap">
+        <canvas id="valorCanvas" width="280" height="280"></canvas>
+        <div class="valor-donut-center">
+          <div class="valor-donut-label" id="donutLabel">Nuestra Propuesta<br>de Valor</div>
+        </div>
+      </div>
+      <div class="valor-col valor-col-right" id="valorRight"></div>
+    </div>
+    <div class="valor-mobile-grid" id="valorMobile"></div>
+  </div>
+</section>
+
+<!-- ALCANCE -->
+<section id="alcance">
+  <div class="container">
+    <div class="alcance-grid">
+      <div class="fade-up">
+        <div class="section-title">Alcance</div>
+        <div class="alcance-text">
+          <p>Entendemos que la <strong>cercanía y la presencia territorial</strong> son claves para brindar soluciones jurídicas ágiles y efectivas.</p>
+          <p>Por eso, contamos con <strong>abogados partners</strong> en distintas localidades y provincias del país, lo que nos permite expandir el alcance de nuestras gestiones y garantizar un servicio de calidad allí donde se lo necesite.</p>
+          <p>De esta manera, nuestra red nos permite estar donde nuestros clientes precisen, acompañando cada gestión con la misma <strong>seriedad y respaldo</strong> que nos caracteriza.</p>
+        </div>
+      </div>
+      <div class="alcance-map fade-up">
+        <svg viewBox="0 0 420 400" xmlns="http://www.w3.org/2000/svg" fill="none">
+          <!-- Elegant abstract Argentina silhouette -->
+          <path d="M185 22 C205 16 242 20 262 33 C282 46 288 68 283 92 C278 116 264 128 270 155 C276 182 294 198 288 228 C282 258 260 278 244 308 C228 338 222 355 208 368 C194 381 188 377 177 362 C166 347 162 318 150 292 C138 266 122 246 118 220 C114 194 130 174 128 150 C126 126 108 110 107 85 C106 60 121 42 142 30 C156 24 178 22 185 22Z" stroke="rgba(44,95,138,0.25)" stroke-width="1" fill="rgba(22,27,34,0.8)"/>
+          <!-- Horizontal grid lines inside shape -->
+          <line x1="130" y1="100" x2="280" y2="100" stroke="rgba(44,95,138,0.08)" stroke-width="0.5"/>
+          <line x1="125" y1="140" x2="282" y2="140" stroke="rgba(44,95,138,0.08)" stroke-width="0.5"/>
+          <line x1="125" y1="180" x2="278" y2="180" stroke="rgba(44,95,138,0.08)" stroke-width="0.5"/>
+          <line x1="128" y1="220" x2="270" y2="220" stroke="rgba(44,95,138,0.08)" stroke-width="0.5"/>
+          <line x1="135" y1="260" x2="255" y2="260" stroke="rgba(44,95,138,0.08)" stroke-width="0.5"/>
+          <!-- Network: HUB = Córdoba -->
+          <circle cx="207" cy="178" r="10" fill="rgba(44,95,138,0.9)"/>
+          <circle cx="207" cy="178" r="18" stroke="rgba(44,95,138,0.3)" stroke-width="1" fill="none"/>
+          <circle cx="207" cy="178" r="26" stroke="rgba(44,95,138,0.12)" stroke-width="0.8" fill="none"/>
+          <!-- Network lines to partners -->
+          <line x1="207" y1="178" x2="172" y2="135" stroke="#2C5F8A" stroke-width="0.8" stroke-dasharray="5,4" opacity="0.5">
+            <animate attributeName="stroke-dashoffset" from="0" to="-9" dur="2s" repeatCount="indefinite"/>
+          </line>
+          <line x1="207" y1="178" x2="245" y2="145" stroke="#2C5F8A" stroke-width="0.8" stroke-dasharray="5,4" opacity="0.5">
+            <animate attributeName="stroke-dashoffset" from="0" to="-9" dur="2.5s" repeatCount="indefinite"/>
+          </line>
+          <line x1="207" y1="178" x2="175" y2="228" stroke="#2C5F8A" stroke-width="0.8" stroke-dasharray="5,4" opacity="0.4">
+            <animate attributeName="stroke-dashoffset" from="0" to="-9" dur="3s" repeatCount="indefinite"/>
+          </line>
+          <line x1="207" y1="178" x2="238" y2="230" stroke="#2C5F8A" stroke-width="0.8" stroke-dasharray="5,4" opacity="0.4">
+            <animate attributeName="stroke-dashoffset" from="0" to="-9" dur="2.2s" repeatCount="indefinite"/>
+          </line>
+          <line x1="207" y1="178" x2="207" y2="100" stroke="#2C5F8A" stroke-width="0.8" stroke-dasharray="5,4" opacity="0.35">
+            <animate attributeName="stroke-dashoffset" from="0" to="-9" dur="1.8s" repeatCount="indefinite"/>
+          </line>
+          <line x1="207" y1="178" x2="160" y2="268" stroke="#2C5F8A" stroke-width="0.8" stroke-dasharray="5,4" opacity="0.3">
+            <animate attributeName="stroke-dashoffset" from="0" to="-9" dur="3.5s" repeatCount="indefinite"/>
+          </line>
+          <!-- Partner nodes -->
+          <circle cx="172" cy="135" r="5" fill="rgba(44,95,138,0.6)" stroke="rgba(44,95,138,0.4)" stroke-width="1"/>
+          <circle cx="245" cy="145" r="4" fill="rgba(44,95,138,0.5)" stroke="rgba(44,95,138,0.3)" stroke-width="1"/>
+          <circle cx="175" cy="228" r="5" fill="rgba(44,95,138,0.5)" stroke="rgba(44,95,138,0.3)" stroke-width="1"/>
+          <circle cx="238" cy="230" r="4" fill="rgba(44,95,138,0.5)" stroke="rgba(44,95,138,0.3)" stroke-width="1"/>
+          <circle cx="207" cy="100" r="4" fill="rgba(44,95,138,0.45)" stroke="rgba(44,95,138,0.3)" stroke-width="1"/>
+          <circle cx="160" cy="268" r="4" fill="rgba(44,95,138,0.4)" stroke="rgba(44,95,138,0.25)" stroke-width="1"/>
+          <!-- CBA label -->
+          <text x="220" y="176" fill="rgba(239,240,242,0.85)" font-size="9" font-family="Barlow,sans-serif" font-weight="600" letter-spacing="0.06em">CBA</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ESTADÍSTICAS -->
+<section id="estadisticas">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:64px" class="fade-up">
+      <div class="section-title" style="text-align:center">Gestiones</div>
+      <p class="section-subtitle" style="text-align:center;margin:0 auto;max-width:480px">Resultados que respaldan nuestra trayectoria en el recupero institucional de créditos.</p>
+    </div>
+    <div class="stats-wrap">
+      <div class="stat-card fade-up">
+        <div class="stat-bar"></div>
+        <span class="stat-num" id="cnt1">0</span>
+        <div class="stat-label">Gestiones<br>realizadas</div>
+      </div>
+      <div class="stat-card fade-up">
+        <div class="stat-bar"></div>
+        <span class="stat-num" id="cnt2">0</span>
+        <div class="stat-label">Acuerdos extrajudiciales<br>realizados</div>
+      </div>
+      <div class="stat-card fade-up">
+        <div class="stat-bar"></div>
+        <span class="stat-num" id="cnt3">0</span>
+        <div class="stat-label">Importes<br>recaudados</div>
+      </div>
+      <div class="stat-card fade-up">
+        <div class="stat-bar"></div>
+        <span class="stat-num" id="cnt4">0</span>
+        <div class="stat-label">Acuerdos<br>cumplidos</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REFERENTES -->
+<section id="referentes">
+  <div class="container">
+    <div class="referentes-intro fade-up">
+      <div class="section-title" style="text-align:center">Referentes</div>
+    </div>
+    <div class="referentes-grid">
+      <div class="referente-card fade-up">
+        <div class="ref-header">
+          <div class="referente-role">Socia Directora</div>
+          <div class="referente-name">Mercedes del Valle Borrini</div>
+          <div class="referente-divider"></div>
+        </div>
+        <ul class="referente-details">
+          <li>Abogada · MP: 1-26482 · MF: Tomo 507 Folio 763</li>
+          <li>Especialista en cobro ejecutivo de aportes de Obras Sociales</li>
+          <li>Experiencia profesional de más de 30 años</li>
+        </ul>
+      </div>
+      <div class="referente-card fade-up">
+        <div class="ref-header">
+          <div class="referente-role">Socio Director</div>
+          <div class="referente-name">Ignacio Lucas Maestre</div>
+          <div class="referente-divider"></div>
+        </div>
+        <ul class="referente-details">
+          <li>Abogado · MP: 1-43531</li>
+          <li>Experiencia en asesoramiento legal a Obras Sociales y entidades del sistema sanitario</li>
+          <li>Formación en negociación y mediación</li>
+          <li>Diplomado en regulación y gestión de servicios de salud</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEGURIDAD INSTITUCIONAL -->
+<section id="fraude">
+  <div class="container">
+    <div class="fraude-inner fade-up">
+      <div class="fraude-icon-wrap">🛡️</div>
+      <div>
+        <div class="fraude-title">Seguridad Institucional</div>
+        <p class="fraude-text">
+          Todos los pagos vinculados a capital, intereses, honorarios o acuerdos deberán realizarse <strong>exclusivamente a las cuentas oficialmente informadas por Estudio Jurídico Borrini</strong> a través de sus canales verificables. Ante cualquier duda o comunicación inusual, recomendamos contactarse directamente con el estudio para <strong>validar la autenticidad de la información recibida</strong>. La seguridad y transparencia en cada gestión forman parte de nuestro compromiso institucional.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:60px" class="fade-up">
+      <div class="section-title" style="text-align:center">Contacto</div>
+      <p class="section-subtitle" style="text-align:center;margin:0 auto">Iniciá tu consulta. Respondemos con criterio técnico y agilidad profesional.</p>
+    </div>
+    <div class="contacto-grid">
+      <div class="contacto-info fade-up">
+        <a href="https://wa.me/5493517051390?text=Hola,%20quiero%20negociar%20mi%20deuda." class="contacto-item" target="_blank" rel="noopener">
+          <span class="contacto-item-icon">📲</span>
+          <span class="contacto-item-text">+54 9 351 705-1390 — WhatsApp</span>
+        </a>
+        <a href="mailto:estudioborrini@gmail.com" class="contacto-item">
+          <span class="contacto-item-icon">✉️</span>
+          <span class="contacto-item-text">estudioborrini@gmail.com</span>
+        </a>
+        <a href="tel:+5493516198981" class="contacto-item">
+          <span class="contacto-item-icon">📞</span>
+          <span class="contacto-item-text">351 619-8981 / 351 241-4800</span>
+        </a>
+        <div class="contacto-item" style="cursor:default">
+          <span class="contacto-item-icon">📍</span>
+          <span class="contacto-item-text">Bv. San Juan 651 7°B · Observatorio · Córdoba</span>
+        </div>
+        <div class="contacto-ctas">
+          <a href="#contacto" class="btn-primary">Solicitar Asesoramiento</a>
+          <a href="https://wa.me/5493517051390?text=Quiero%20negociar%20mi%20deuda." class="btn-outline" target="_blank" rel="noopener">Quiero Negociar</a>
+        </div>
+        <div style="margin-top:4px">
+          <a href="https://wa.me/5493517051390?text=Consulto%20por%20estado%20libre%20de%20deuda." class="btn-hire" target="_blank" rel="noopener">Libre de Deuda</a>
+        </div>
+      </div>
+      <div class="contacto-form fade-up">
+        <div class="form-group">
+          <label class="form-label">Nombre completo</label>
+          <input type="text" class="form-input" placeholder="Su nombre">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-input" placeholder="correo@ejemplo.com">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Teléfono</label>
+          <input type="tel" class="form-input" placeholder="+54 351 000-0000">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Consulta</label>
+          <textarea class="form-input form-textarea" placeholder="Describa brevemente su situación o consulta..."></textarea>
+        </div>
+        <button class="form-submit" onclick="handleFormSubmit(this)">Enviar Consulta</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div style="display:flex;align-items:center;gap:10px">
+        <div class="nav-logo-icon" style="width:40px;height:40px;font-size:20px">B</div>
+        <div>
+          <div style="font-family:'Barlow Condensed',sans-serif;font-size:20px;font-weight:700;letter-spacing:0.05em">ESTUDIO BORRINI</div>
+          <div style="font-size:10px;letter-spacing:0.12em;color:var(--white2);text-transform:uppercase">Asistencia Jurídica</div>
+        </div>
+      </div>
+      <p>Recupero profesional de créditos en el ámbito de los agentes de seguro de salud (Ley 23.660 y normas complementarias).</p>
+    </div>
+    <nav class="footer-nav">
+      <h4>Navegación</h4>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#metodologia">Metodología</a></li>
+        <li><a href="#servicios">Etapa Judicial</a></li>
+        <li><a href="#valor">Valor</a></li>
+        <li><a href="#alcance">Alcance</a></li>
+        <li><a href="#estadisticas">Estadísticas</a></li>
+        <li><a href="#referentes">Referentes</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="footer-contact">
+      <h4>Contacto</h4>
+      <p>📲 +54 9 351 705-1390</p>
+      <p>✉️ estudioborrini@gmail.com</p>
+      <p>📞 351 619-8981</p>
+      <p>📍 Bv. San Juan 651 7°B<br>Observatorio · Córdoba</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-disclaimer">
+      © 2026 Estudio Borrini – Asistencia Jurídica. Todos los derechos reservados.<br>
+      La información contenida en este sitio tiene carácter orientativo y no constituye asesoramiento jurídico formal.
+    </p>
+    <div class="footer-legal">
+      Abg. Mercedes del Valle Borrini · MP: 1-26482 · MF: Tomo 507 Folio 763<br>
+      Abg. Ignacio Lucas Maestre · MP: 1-43531
+    </div>
+  </div>
+</footer>
+
+<script>
+// NAV SCROLL
+window.addEventListener('scroll',()=>{
+  const nav=document.getElementById('navbar');
+  if(nav)nav.style.background=window.scrollY>50?'rgba(14,18,22,0.97)':'rgba(17,20,24,0.93)';
+});
+
+// HAMBURGER
+function toggleMenu(){
+  const menu=document.querySelector('.nav-menu');
+  const isOpen=menu.style.display==='flex';
+  menu.style.display=isOpen?'none':'flex';
+  if(!isOpen){
+    Object.assign(menu.style,{flexDirection:'column',position:'fixed',top:'64px',left:'0',right:'0',background:'rgba(14,18,22,0.98)',padding:'24px 5%',gap:'20px',zIndex:'999',borderBottom:'1px solid rgba(44,95,138,0.18)'});
+  }
+}
+
+// NOSOTROS CANVAS - abstract dot grid pattern
+const nCanvas=document.getElementById('nosotrosCanvas');
+if(nCanvas){
+  const nc=nCanvas.getContext('2d');
+  const cols=16,rows=9;
+  const w=nCanvas.width/cols,h=nCanvas.height/rows;
+  const pattern=[
+    [0,0,0,1,1,1,1,0,0,1,1,1,1,0,0,0],
+    [0,0,1,1,1,2,1,1,1,1,2,1,1,1,0,0],
+    [0,1,1,2,1,1,1,1,1,1,1,1,2,1,1,0],
+    [0,1,2,1,1,1,2,1,1,2,1,1,1,2,1,0],
+    [1,1,1,1,2,1,1,1,1,1,1,2,1,1,1,1],
+    [0,1,2,1,1,1,2,1,1,2,1,1,1,2,1,0],
+    [0,1,1,2,1,1,1,1,1,1,1,1,2,1,1,0],
+    [0,0,1,1,1,2,1,1,1,1,2,1,1,1,0,0],
+    [0,0,0,1,1,1,1,0,0,1,1,1,1,0,0,0],
+  ];
+  function drawGrid(){
+    nc.clearRect(0,0,nCanvas.width,nCanvas.height);
+    for(let r=0;r<rows;r++){
+      for(let c=0;c<cols;c++){
+        const v=pattern[r]?pattern[r][c]||0:0;
+        const cx=c*w+w/2, cy=r*h+h/2, rad=v===0?1.5:v===2?3.5:2.5;
+        nc.beginPath();
+        nc.arc(cx,cy,rad,0,Math.PI*2);
+        if(v===2){nc.fillStyle='rgba(74,143,204,0.75)'}
+        else if(v===1){nc.fillStyle='rgba(44,95,138,0.4)'}
+        else{nc.fillStyle='rgba(46,63,107,0.15)'}
+        nc.fill();
+      }
+    }
+    // draw connecting lines between lit dots
+    nc.strokeStyle='rgba(44,95,138,0.12)';nc.lineWidth=0.5;
+    for(let r=0;r<rows;r++){
+      for(let c=0;c<cols;c++){
+        if(pattern[r]&&pattern[r][c]>0&&c<cols-1&&pattern[r][c+1]>0){
+          nc.beginPath();nc.moveTo(c*w+w/2,r*h+h/2);nc.lineTo((c+1)*w+w/2,r*h+h/2);nc.stroke();
+        }
+      }
+    }
+  }
+  drawGrid();
+}
+
+// VALOR DONUT
+const valorItems=[
+  {label:'Asesores Multidisciplinarios',icon:'👥',color:'#2C4A7A',sub:'Externos'},
+  {label:'Herramientas Digitales / IA',icon:'💻',color:'#1E3D6B',sub:'Tecnología aplicada'},
+  {label:'Gestión de Plan de Pagos',icon:'📅',color:'#243856',sub:'Acuerdos flexibles'},
+  {label:'Base de Datos Propia',icon:'🗃️',color:'#2A3F5F',sub:'Información estratégica'},
+  {label:'Costos Asumidos',icon:'💼',color:'#2E4A6A',sub:'Sin riesgo para el cliente'},
+  {label:'Disponibilidad Operativa',icon:'🕐',color:'#1D3A5F',sub:'Respuesta continua'},
+  {label:'Equipo Legal Especializado',icon:'⚖️',color:'#253F72',sub:'Ley 23.660'},
+  {label:'Formación en Negociaciones',icon:'🤝',color:'#1A3360',sub:'Mediación y acuerdos'},
+  {label:'Honorarios s/ Recaudado',icon:'📈',color:'#2A4870',sub:'Alineados al resultado'},
+  {label:'Trayectoria y Confianza',icon:'🏆',color:'#243C68',sub:'+30 años de experiencia'},
+];
+
+// Populate left/right columns
+const vLeft=document.getElementById('valorLeft');
+const vRight=document.getElementById('valorRight');
+const vMob=document.getElementById('valorMobile');
+valorItems.forEach((item,i)=>{
+  const el=document.createElement('div');
+  el.className='valor-item';
+  el.dataset.idx=i;
+  const swatch=`<div class="valor-item-swatch" style="background:${item.color};opacity:0.8"></div>`;
+  const iconEl=`<div class="valor-item-icon-char">${item.icon}</div>`;
+  const textEl=`<div class="valor-item-text"><div class="valor-item-title">${item.label}</div><div class="valor-item-sub">${item.sub}</div></div>`;
+  el.innerHTML= iconEl+textEl;
+  el.addEventListener('mouseenter',()=>highlightSegment(i));
+  el.addEventListener('mouseleave',()=>highlightSegment(-1));
+  if(i<5&&vLeft)vLeft.appendChild(el);
+  else if(vRight)vRight.appendChild(el);
+  // mobile
+  if(vMob){
+    const mel=document.createElement('div');
+    mel.style.cssText=`display:flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid rgba(44,95,138,0.18);border-radius:2px;`;
+    mel.innerHTML=`<div style="width:8px;height:8px;border-radius:50%;background:${item.color};flex-shrink:0"></div><div style="font-size:11px;color:#9AA5B4;text-transform:uppercase;letter-spacing:0.05em;line-height:1.3">${item.label}</div>`;
+    vMob.appendChild(mel);
+  }
+});
+
+const vCanvas=document.getElementById('valorCanvas');
+let hovered=-1;
+if(vCanvas){
+  const vc=vCanvas.getContext('2d');
+  const cx=140,cy=140,ro=128,ri=82;
+  const total=valorItems.length;
+  const gap=0.035;
+  const arc=((Math.PI*2)/total)-gap;
+  function drawValor(hi){
+    vc.clearRect(0,0,280,280);
+    valorItems.forEach((item,i)=>{
+      const isH=i===hi;
+      vc.save();
+      if(isH){vc.translate(140,140);vc.scale(1.05,1.05);vc.translate(-140,-140)}
+      vc.beginPath();
+      const sa=-Math.PI/2+i*(arc+gap);
+      vc.moveTo(cx+Math.cos(sa)*ri,cy+Math.sin(sa)*ri);
+      vc.arc(cx,cy,ro,sa,sa+arc);
+      vc.arc(cx,cy,ri,sa+arc,sa,true);
+      vc.closePath();
+      const base=parseInt(item.color.slice(1),16);
+      const br=(base>>16)&0xff, bg=(base>>8)&0xff, bb=base&0xff;
+      const amt=isH?30:0;
+      const fr=Math.min(255,br+amt),fg=Math.min(255,bg+amt),fb=Math.min(255,bb+amt);
+      vc.fillStyle=`rgb(${fr},${fg},${fb})`;
+      vc.fill();
+      vc.strokeStyle='rgba(17,20,24,0.5)';vc.lineWidth=2;vc.stroke();
+      vc.restore();
+    });
+  }
+  function highlightSegment(idx){
+    hovered=idx;
+    drawValor(idx);
+    const lbl=document.getElementById('donutLabel');
+    lbl.textContent=idx>=0?valorItems[idx].label:'Nuestra Propuesta\nde Valor';
+    if(idx>=0)lbl.style.color='rgba(239,240,242,0.95)';
+    else lbl.style.color='';
+  }
+  drawValor(-1);
+  vCanvas.addEventListener('mousemove',e=>{
+    const rect=vCanvas.getBoundingClientRect();
+    const sx=(vCanvas.width/rect.width),sy=(vCanvas.height/rect.height);
+    const x=(e.clientX-rect.left)*sx-cx;
+    const y=(e.clientY-rect.top)*sy-cy;
+    const dist=Math.sqrt(x*x+y*y);
+    if(dist<ro&&dist>ri){
+      let angle=Math.atan2(y,x);
+      if(angle<-Math.PI/2)angle+=Math.PI*2;
+      const norm=angle+Math.PI/2;
+      let idx=Math.floor(norm/(arc+gap));
+      idx=Math.max(0,Math.min(total-1,idx));
+      if(idx!==hovered)highlightSegment(idx);
+    } else if(hovered!==-1){highlightSegment(-1)}
+  });
+  vCanvas.addEventListener('mouseleave',()=>highlightSegment(-1));
+}
+
+// STATS COUNTER
+function animateCount(el,target,suffix,duration){
+  const start=performance.now();
+  function step(now){
+    const p=Math.min((now-start)/duration,1);
+    const ease=1-Math.pow(1-p,3);
+    const val=Math.round(ease*target);
+    el.textContent=(target>=10000?'+'+val.toLocaleString('es-AR'):val>=100?'+'+val.toLocaleString('es-AR'):val)+suffix;
+    if(p<1)requestAnimationFrame(step);
+    else el.textContent=(target>=10000?'+'+target.toLocaleString('es-AR'):'+'+target.toLocaleString('es-AR'))+suffix;
+  }
+  requestAnimationFrame(step);
+}
+const statsData=[
+  {id:'cnt1',target:10000,suffix:'',duration:1800},
+  {id:'cnt2',target:5000,suffix:'',duration:1600},
+  {id:'cnt3',target:100,suffix:'M',duration:1400},
+  {id:'cnt4',target:80,suffix:'%',duration:1200},
+];
+let statsAnimated=false;
+
+// INTERSECTION OBSERVER
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.classList.add('visible');
+      // trigger stats if stat card
+      if(e.target.closest('#estadisticas')&&!statsAnimated){
+        statsAnimated=true;
+        statsData.forEach(s=>{
+          const el=document.getElementById(s.id);
+          if(el)animateCount(el,s.target,s.suffix,s.duration);
+        });
+      }
+    }
+  });
+},{threshold:0.15});
+document.querySelectorAll('.fade-up,.process-step,.stat-card').forEach(el=>observer.observe(el));
+
+// FORM
+function handleFormSubmit(btn){
+  const inputs=btn.closest('.contacto-form').querySelectorAll('.form-input');
+  const nombre=inputs[0].value.trim(),email=inputs[1].value.trim(),msg=inputs[3].value.trim();
+  if(!nombre||!email){
+    btn.textContent='Complete nombre y email';btn.style.background='#333';
+    setTimeout(()=>{btn.textContent='Enviar Consulta';btn.style.background=''},2000);return;
+  }
+  const waMsg=encodeURIComponent(`Hola, soy ${nombre} (${email}). ${msg||'Quiero hacer una consulta.'}`);
+  window.open(`https://wa.me/5493517051390?text=${waMsg}`,'_blank');
+  btn.textContent='Redirigiendo a WhatsApp...';btn.style.background='#25D366';
+  setTimeout(()=>{btn.textContent='Enviar Consulta';btn.style.background=''},3000);
+}
+
+// SMOOTH SCROLL
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const h=a.getAttribute('href');
+    if(h==='#')return;
+    e.preventDefault();
+    const t=document.querySelector(h);
+    if(t)t.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+});
+</script>
+</body>
+</html>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
